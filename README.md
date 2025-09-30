@@ -28,9 +28,20 @@
 ---
 
 ## 🌐 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR_LINKEDIN)
 [![Gmail](https://img.shields.io/badge/Gmail-Say%20Hi-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dungnguyenvp6886@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-Chat-blue?style=for-the-badge&logo=telegram)](https://t.me/YOUR_TELEGRAM)
+[![Telegram](https://img.shields.io/badge/Telegram-Chat-blue?style=for-the-badge&logo=telegram)](https://t.me/nvdung03)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/ITKenTo)
+
+
+---
+
+## 🌟 Future Goals
+- 🚀 Level up my Android skills and become a Kotlin ninja 🥷
+- 🤖 Build cool apps that make people go "Wow!" 😎
+- 🌐 Contribute to open-source like a boss 💪
+- 🎨 Experiment with fun UI/UX designs and animations ✨
+- 🌱 Learn new tech like Node.js, PHP, Flutter… basically everything 🤯
+- 📝 Share tips, tricks, and memes with the dev community 😜
 
 ---
 
@@ -40,6 +51,12 @@
 - 🐱 Pet project: Secret Android widget ideas 🤫  
 
 ---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
 
 ✨ *“Code not just to run, but to chill 😎”*  
 🎉 *Keep calm and Kotlin on!*  
